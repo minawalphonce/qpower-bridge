@@ -15,5 +15,5 @@ jobs:
         env:
           BB_TOKEN: ${{ secrets.BITBUCKET_TOKEN }}
         run: |
-          git remote add bitbucket https://x-token-auth:${BB_TOKEN}@bitbucket.org/YOUR_WORKSPACE/YOUR_REPO.git
+          git remote add bitbucket https://x-token-auth:${BB_TOKEN}@bitbucket.org/vcgab/geb.git
           git push bitbucket develop
