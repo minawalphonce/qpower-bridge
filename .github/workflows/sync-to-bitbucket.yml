@@ -1,0 +1,19 @@
+name: Sync Develop to Bitbucket
+on:
+  push:
+    branches:
+      - develop
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Push develop to Bitbucket
+        env:
+          BB_TOKEN: ${{ secrets.BITBUCKET_TOKEN }}
+        run: |
+          git remote add bitbucket https://x-token-auth:${BB_TOKEN}@bitbucket.org/YOUR_WORKSPACE/YOUR_REPO.git
+          git push bitbucket develop
