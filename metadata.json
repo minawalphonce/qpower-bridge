@@ -1,0 +1,7 @@
+{
+  "name": "QPower - Complete EV Platform",
+  "description": "Official website for QPower: The complete real-time EV Platform, QPower Driver Mobile App, smart fleet management, and developer protocol simulators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
